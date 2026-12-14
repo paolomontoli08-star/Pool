@@ -1,9 +1,15 @@
-# Pacchetti skill per Claude.ai
+# Skill per Claude.ai
 
-Questa cartella contiene uno ZIP separato per ciascuna delle 74 skill in `.claude/skills/`.
-Ogni archivio include la cartella della skill, il suo `SKILL.md`, gli eventuali file di
-supporto e la licenza della sorgente.
+`claude-skills-self-contained.zip` contiene tutte le 74 skill in cartelle separate. I materiali
+di supporto (documenti, riferimenti e script) sono incorporati nel rispettivo `SKILL.md`, così
+puoi caricare il singolo file senza perdere quei contenuti. Le licenze originali sono incluse
+nella cartella `LICENSES/` dello ZIP.
 
-Per importare una skill, scarica il relativo `.zip` e caricalo dalla sezione Skills di
-Claude.ai. Gli archivi sono separati perché ogni ZIP rappresenta una singola skill.
-Per usare le skill in Claude Code, invece, apri la repository: non serve caricare gli ZIP.
+Estrai lo ZIP e carica il `SKILL.md` della skill desiderata dalla sezione Skills di Claude.ai.
+Se Claude.ai richiede un caricamento per skill, ripeti l’operazione per ciascun file: lo ZIP
+riunisce i pacchetti per comodità, ma non garantisce che Claude importi tutte le skill con un
+solo caricamento.
+
+Gli ZIP individuali presenti in questa cartella sono le versioni originali con i file di
+supporto separati. Per usare le skill in Claude Code, apri la repository: non serve caricare
+gli ZIP.
