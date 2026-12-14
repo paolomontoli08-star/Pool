@@ -1,5 +1,5 @@
 ---
-name: free-claude-code
+name: free-code-gateway
 description: Use when installing, configuring, troubleshooting, or contributing to Free Claude Code (FCC), the local gateway that routes coding agents to supported AI providers and APIs.
 ---
 
